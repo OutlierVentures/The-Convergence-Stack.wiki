@@ -1,5 +1,3 @@
-# The Convergence Stack
-
 At Outlier Ventures we support the development of the next era of digital infrastructure: The Convergence Stack.
 
 The Convergence Stack is a set of privacy-preserving, peer-to-peer open-source technologies that are decentralising the cloud and unbundling the Web 2.0.
