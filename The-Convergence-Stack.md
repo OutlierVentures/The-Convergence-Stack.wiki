@@ -24,6 +24,8 @@ The Convergence Stack is a set of privacy-preserving, peer-to-peer open-source t
 
 [GitHub](https://github.com/iotaledger)
 
+[Docs](https://docs.iota.org/)
+
 [Blog](https://blog.iota.org)
 
 [Discord](https://discord.iota.org)
@@ -34,6 +36,8 @@ The Convergence Stack is a set of privacy-preserving, peer-to-peer open-source t
 
 [GitHub](https://github.com/ethereum)
 
+[Docs](https://www.ethereum.org/developers/)
+
 [Blog](https://blog.ethereum.org)
 
 ### Bitcoin - Peer-to-peer electronic cash
@@ -41,6 +45,8 @@ The Convergence Stack is a set of privacy-preserving, peer-to-peer open-source t
 [Website](https://bitcoin.org)
 
 [GitHub](https://github.com/bitcoin)
+
+[Docs](https://bitcoin.org/en/developer-documentation)
 
 [Blog](https://bitcoin.org/en/blog)
 
@@ -51,6 +57,8 @@ The Convergence Stack is a set of privacy-preserving, peer-to-peer open-source t
 [Website](https://rightmesh.io)
 
 [GitHub](https://github.com/RightMesh)
+
+[Docs](https://developer.rightmesh.io/)
 
 [Blog](https://medium.com/rightmesh)
 
@@ -64,6 +72,8 @@ The Convergence Stack is a set of privacy-preserving, peer-to-peer open-source t
 
 [GitHub (OrbitDB)](https://github.com/orbitdb)
 
+[Docs (OrbitDB)](https://github.com/orbitdb/orbit-db/blob/master/GUIDE.md)
+
 [GitHub (Haja Networks)](https://github.com/hajanetworks)
 
 # Bridges
@@ -74,17 +84,21 @@ The Convergence Stack is a set of privacy-preserving, peer-to-peer open-source t
 
 [GitHub](https://github.com/cosmos)
 
+[Docs](https://cosmos.network/docs/)
+
 [Blog](https://blog.cosmos.network)
 
 [Telegram](https://t.me/cosmosproject)
 
 # Authentication
 
-### Sovrin Foundation - Portable and private digital identity
+### Sovrin - Portable and private digital identity
 
 [Website](https://sovrin.org)
 
 [GitHub](https://github.com/sovrin-foundation)
+
+[Docs](https://github.com/hyperledger/indy-sdk/blob/master/docs/getting-started/indy-walkthrough.md)
 
 [Blog](https://blog.sovrin.org)
 
@@ -98,6 +112,8 @@ The Convergence Stack is a set of privacy-preserving, peer-to-peer open-source t
 
 [GitHub](https://github.com/f-o-a-m/)
 
+[Docs](https://f-o-a-m.github.io/foam.developer/)
+
 [Blog](https://blog.foam.space)
 
 [Discourse](https://discourse.foam.space)
@@ -107,6 +123,8 @@ The Convergence Stack is a set of privacy-preserving, peer-to-peer open-source t
 [Website](https://chain.link)
 
 [GitHub](https://github.com/smartcontractkit)
+
+[Docs](https://docs.chain.link/docs/welcome-to-chainlink)
 
 [Blog](https://blog.chain.link)
 
@@ -120,6 +138,8 @@ The Convergence Stack is a set of privacy-preserving, peer-to-peer open-source t
 
 [GitHub](https://github.com/Agoric)
 
+[Docs](https://github.com/Agoric/Documentation)
+
 [Blog](https://agoric.com/blog/)
 
 [Telegram](https://t.me/agoricsystems)
@@ -129,6 +149,8 @@ The Convergence Stack is a set of privacy-preserving, peer-to-peer open-source t
 [Website](https://golem.network)
 
 [GitHub](https://github.com/golemfactory)
+
+[Docs](https://docs.golem.network/#/)
 
 [Blog](https://blog.golemproject.net)
 
@@ -142,6 +164,8 @@ The Convergence Stack is a set of privacy-preserving, peer-to-peer open-source t
 
 [GitHub](https://github.com/oceanprotocol)
 
+[Docs](https://docs.oceanprotocol.com/)
+
 [Blog](https://blog.oceanprotocol.com)
 
 [Gitter](https://gitter.im/oceanprotocol/Lobby)
@@ -151,6 +175,8 @@ The Convergence Stack is a set of privacy-preserving, peer-to-peer open-source t
 [Website](https://aragon.org)
 
 [GitHub](https://github.com/aragon)
+
+[Docs](https://wiki.aragon.org/)
 
 [Blog](https://blog.aragon.org)
 
@@ -163,6 +189,8 @@ The Convergence Stack is a set of privacy-preserving, peer-to-peer open-source t
 [Website](https://www.seedtoken.io)
 
 [GitHub](https://github.com/SeedVault)
+
+[Docs](https://www.seedtoken.io/#learn-more)
 
 [Blog](https://medium.com/seedtoken)
 
