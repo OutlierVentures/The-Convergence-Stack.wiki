@@ -12,6 +12,8 @@ The Convergence Stack is a set of privacy-preserving, peer-to-peer open-source t
 
 [GitHub](https://github.com/fetchai)
 
+[Docs](https://docs.fetch.ai/)
+
 [Blog](https://medium.com/fetch-ai)
 
 [Telegram](https://t.me/fetch_ai)
